@@ -336,6 +336,16 @@
       "tutor_session": "CONTROLE_TD7_S3"
     },
     {
+      "id": "controle-durees-s3",
+      "version": 2,
+      "evaluator": "controle-durees-s3",
+      "active": true,
+      "semester": "S3",
+      "mode": "controle",
+      "notebook": "Notebooks contrôles finaux/S3/S3_Controle_durees_Etudiant.ipynb",
+      "tutor_session": "CONTROLE_DUREES_S3"
+    },
+    {
       "id": "dm-intermediaire-s1",
       "version": 1,
       "evaluator": "dm-intermediaire-s1",

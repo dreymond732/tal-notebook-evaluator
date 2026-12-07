@@ -60,6 +60,7 @@ EVALUATORS = {
     'controle-td5-s3': ('Contrôle TD5 S3 - Acquis cumulés', 'app_correction_Controle_TD5_S3'),
     'controle-td6-s3': ('Contrôle TD6 S3 - Acquis cumulés', 'app_correction_Controle_TD6_S3'),
     'controle-td7-s3': ('Contrôle TD7 S3 - Acquis cumulés', 'app_correction_Controle_TD7_S3'),
+    'controle-durees-s3': ('Contrôle S3 — Durées d’un manuel traduit', 'app_correction_controle_durees_S3'),
     'Controletilt-s1': ('Contrôle TAL - S1', 'app_correction_controle_S1'),
     #'ControleS2': ('Contrôle S2', 'app_correction_controle_S2'),
     'ControleDevoirMaisonS2': ('Devoir maison S2 — Approfondissement', 'app_correction_devoirMaisonS2'),
@@ -110,6 +111,7 @@ EVALUATOR_MODES = {
     'controle-td5-s3': 'controle',
     'controle-td6-s3': 'controle',
     'controle-td7-s3': 'controle',
+    'controle-durees-s3': 'controle',
     'td-r0-s3': 'td',
     'td-r1-s3': 'td',
     'td-r2-s3': 'td',
@@ -165,6 +167,7 @@ EVALUATOR_SEMESTERS = {
     'controle-td5-s3': 'S3',
     'controle-td6-s3': 'S3',
     'controle-td7-s3': 'S3',
+    'controle-durees-s3': 'S3',
     'td-r0-s3': 'S3',
     'td-r1-s3': 'S3',
     'td-r2-s3': 'S3',
@@ -308,7 +311,10 @@ def route_evaluator(eval_module, display_name, eval_name):
                 # Appel de la fonction de correction du module chargé
                 if hasattr(eval_module, 'check_notebook'):
                     score, details, max_s, info, err = eval_module.check_notebook(content_str, file.filename)
-                    if err: raise Exception(err)
+                    if err:
+                        if eval_name == 'controle-durees-s3':
+                            raise ContractError(err)
+                        raise Exception(err)
                     if identity is not None:
                         info = dict(info, **identity, contract_version=CONTRACT_VERSIONS[eval_name])
 
@@ -330,6 +336,7 @@ def route_evaluator(eval_module, display_name, eval_name):
                     if not is_td:
                         # Le template historique rend student_answer avec |safe.
                         # Un rapport enseignant ne doit pas exécuter du HTML étudiant.
+                        params['attendus_sur_ecart'] = eval_name == 'controle-durees-s3'
                         params['details'] = [dict(d, student_answer=escape(d.get('student_answer', '')))
                                              for d in details]
                     # Préparer le bilan étudiant du DM avant l'enregistrement

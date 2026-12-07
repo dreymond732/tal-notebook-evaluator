@@ -52,7 +52,7 @@ class TeacherSheetPresentationTests(unittest.TestCase):
         # Le dénominateur n'est jamais une estimation : vérifié dans chaque correcteur.
         all_eval = [e for e in load_catalog() if e["active"] and e["evaluator"]
                     and e["evaluator"] != "Controletilt-s1"]
-        self.assertEqual(len(all_eval), 45)
+        self.assertEqual(len(all_eval), 46)
         for entry in all_eval:
             with self.subTest(evaluator=entry["evaluator"]):
                 ev = entry["evaluator"]
