@@ -33,7 +33,7 @@ class StrictS3Contracts(unittest.TestCase):
     def test_catalog_and_complete_contracts(self):
         entries = [e for e in load_catalog() if e['semester'] == 'S3' and e['active'] and e['evaluator'] in S3_QUESTION_COUNTS]
         self.assertEqual({e['evaluator'] for e in entries}, set(S3_QUESTION_COUNTS))
-        self.assertEqual(len(entries), 18)
+        self.assertEqual(len(entries), 19)
         for entry in entries:
             self.assertEqual(entry['version'], 2)
             nb = fixture(entry['evaluator'])

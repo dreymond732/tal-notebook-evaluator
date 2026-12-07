@@ -17,6 +17,7 @@ from presentation_order_evidence import archive_legacy_path
 
 NEW_S1 = 'Notebooks contrôles finaux/S1/Controle_final_S1_python.ipynb'
 OLD_S1 = 'Notebooks contrôles finaux/DevoirS1.ipynb'
+DUREES_S3 = 'Notebooks contrôles finaux/S3/S3_Controle_durees_Etudiant.ipynb'
 FINAL_S2 = 'Notebooks contrôles finaux/S2/Controle_final_S2_algorithmique_fichiers.ipynb'
 
 
@@ -30,9 +31,9 @@ class AllControlsDistributionTests(unittest.TestCase):
     def test_every_registered_control_and_only_allowed_notebooks_are_generated(self):
         entries = load_catalog()
         original = {p: p.read_bytes() for _, p in prep.distribution_sources()}
-        self.assertEqual(len(list(prep.active_sources())), 46)
-        self.assertEqual(prep.render(self.output, self.url), 43)
-        self.assertEqual(prep.verify_rendered(self.output, self.url), 43)
+        self.assertEqual(len(list(prep.active_sources())), 47)
+        self.assertEqual(prep.render(self.output, self.url), 44)
+        self.assertEqual(prep.verify_rendered(self.output, self.url), 44)
         self.assertEqual({p.relative_to(self.output).as_posix() for p in self.output.rglob('*.ipynb')},
                          {e['notebook'] for e in entries
                           if not e.get('archived', False) and (e['active'] or e['mode'] == 'controle')})
@@ -64,7 +65,7 @@ class AllControlsDistributionTests(unittest.TestCase):
         with self.assertRaises(ContractError):
             resolve_notebook(generated)
         client = create_app().test_client()
-        self.assertEqual(client.get('/health').json['evaluators'], 46)
+        self.assertEqual(client.get('/health').json['evaluators'], 47)
         with patch('routes.process_submission') as persist:
             response = client.post('/submit', data={'file': (io.BytesIO(json.dumps(generated).encode()), 'copie.ipynb')})
             self.assertEqual(response.status_code, 400)
@@ -79,7 +80,10 @@ class AllControlsDistributionTests(unittest.TestCase):
                 prep.render(self.output, self.url)
                 marker = self.output / prep.MANIFEST
                 manifest = json.loads(marker.read_text())
-                self.assertEqual(len(manifest['notebooks']), 43)
+                self.assertEqual(len(manifest['notebooks']), 44)
+                # The durations control did not exist in either historical deployment.
+                (self.output / DUREES_S3).unlink()
+                manifest['notebooks'].remove(DUREES_S3)
                 # Recreate the former four distributed syntheses at their exact
                 # original paths, preserving a realistic 47-file managed tree.
                 former_paths = []
@@ -103,14 +107,15 @@ class AllControlsDistributionTests(unittest.TestCase):
                                   for path in self.output.rglob('*.ipynb')},
                                  set(manifest['notebooks']))
                 marker.write_text(json.dumps(manifest))
-                self.assertEqual(prep.render(self.output, self.url), 43)
+                self.assertEqual(prep.render(self.output, self.url), 44)
                 self.assertFalse((self.output / OLD_S1).exists())
                 self.assertTrue((self.output / NEW_S1).is_file())
                 self.assertTrue((self.output / FINAL_S2).is_file())
+                self.assertTrue((self.output / DUREES_S3).is_file())
                 for former in former_paths:
                     self.assertFalse((self.output / former).exists())
                 self.assertFalse((self.output / 'historique').exists())
-                self.assertEqual(prep.verify_rendered(self.output, self.url), 43)
+                self.assertEqual(prep.verify_rendered(self.output, self.url), 44)
 
     def test_inactive_source_identity_is_checked_before_replacing_distribution(self):
         entry = next(e for e in load_catalog() if e['notebook'] == FINAL_S2)

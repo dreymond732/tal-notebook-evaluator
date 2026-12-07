@@ -58,10 +58,12 @@ S1_FINAL_REVISED_SUBJECTS = {"Notebooks contrôles finaux/DevoirS1.ipynb": "Cont
 REVISED_SUBJECTS = (R012_REVISED_SUBJECTS | S3_REVISED_SUBJECTS | S1_REVISED_SUBJECTS
                     | S2_REVISED_SUBJECTS | S1_FINAL_REVISED_SUBJECTS)
 ADDED_ACTIVE_SUBJECTS = {
+    "Notebooks contrôles finaux/S3/S3_Controle_durees_Etudiant.ipynb",
     "Notebooks TD/S3/TD1B_S3_entites_similarite_regles.ipynb",
     "Notebooks contrôles finaux/S1/DM_intermediaire_S1.ipynb",
 }
 ADDED_EXCLUDED_NOTEBOOKS = {
+    "Corrigés modèles/Contrôles finaux/controle-durees-s3/S3_Controle_durees_Correcteur_enseignant.ipynb",
     "Corrigés modèles/Contrôles finaux/dm-intermediaire-s1/DM_intermediaire_S1_corrige_non_execute.ipynb",
     "Corrigés modèles/Contrôles finaux/controle-s1-v2/Controle_S1_v2_corrige_non_execute.ipynb",
 }
@@ -312,8 +314,9 @@ class MigrationIntegrityTests(unittest.TestCase):
                 notebook = json.loads((ROOT / presentation_path(path)).read_text())
                 entry = resolve_notebook(notebook)
                 self.assertEqual(entry["notebook"], presentation_path(path))
-                self.assertEqual((entry["semester"], entry["mode"]),
-                                 ("S3", "td") if entry["id"] == "td1b-s3" else ("S1", "controle"))
+                attendu = {"td1b-s3": ("S3", "td"), "dm-intermediaire-s1": ("S1", "controle"),
+                           "controle-durees-s3": ("S3", "controle")}
+                self.assertEqual((entry["semester"], entry["mode"]), attendu[entry["id"]])
                 validate_cell_metadata(notebook)
         exclusions = {e["notebook"]: e for e in self.tutors["excluded_notebooks"]}
         for path in ADDED_EXCLUDED_NOTEBOOKS:
