@@ -54,8 +54,8 @@ class NotebookArchivesTests(unittest.TestCase):
     def test_distribution_excludes_archives_but_keeps_all_current_controls(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory) / 'dist'
-            self.assertEqual(prep.render(output, 'https://example.test/tal'), 43)
-            self.assertEqual(prep.verify_rendered(output, 'https://example.test/tal'), 43)
+            self.assertEqual(prep.render(output, 'https://example.test/tal'), 44)
+            self.assertEqual(prep.verify_rendered(output, 'https://example.test/tal'), 44)
             expected = {e['notebook'] for e in contract.load_catalog()
                         if not e.get('archived') and (e['active'] or e['mode'] == 'controle')}
             paths = {p.relative_to(output).as_posix() for p in output.rglob('*.ipynb')}
@@ -63,7 +63,7 @@ class NotebookArchivesTests(unittest.TestCase):
             self.assertFalse((output / 'historique').exists())
             self.assertFalse((output / 'Corrigés modèles').exists())
             self.assertEqual(len(list((output / 'Notebooks TD/S1').glob('*.ipynb'))), 15)
-            self.assertEqual(sum(p.startswith('Notebooks contrôles finaux/') for p in paths), 13)
+            self.assertEqual(sum(p.startswith('Notebooks contrôles finaux/') for p in paths), 14)
 
     def test_archived_routing_and_grading_remain_compatible_with_saved_copies(self):
         entries = {e['id']: e for e in contract.load_catalog()}
@@ -90,7 +90,7 @@ class NotebookArchivesTests(unittest.TestCase):
 
     def test_semester_menu_hides_old_editions_but_direct_routes_remain(self):
         client = create_app().test_client()
-        self.assertEqual(client.get('/health').json['evaluators'], 46)
+        self.assertEqual(client.get('/health').json['evaluators'], 47)
         html = client.get('/semestre/S1').get_data(as_text=True)
         for key in ARCHIVED_IDS:
             self.assertNotIn(f'/eval/{key}"', html)

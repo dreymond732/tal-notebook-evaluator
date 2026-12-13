@@ -73,7 +73,7 @@ class AuditAllTdsTests(unittest.TestCase):
         self.assertTrue(all(row["etudiants_suivi"] == 1 for row in report["resultats"]))
         self.assertNotIn("MARTIN", format_report(report))
         self.assertNotIn("000123", repr(report))
-        self.assertEqual(len(audit(self.root, "2026-2027", all_evaluations=True)["resultats"]), 45)
+        self.assertEqual(len(audit(self.root, "2026-2027", all_evaluations=True)["resultats"]), 46)
 
     def test_each_td_scanned_even_if_nothing_submitted(self):
         self.recalc()

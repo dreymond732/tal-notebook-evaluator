@@ -18,7 +18,8 @@ HUMAN_REVIEW_QUESTION_COUNTS = {}  # No active manual-only submissions.
 STRICT_REVISIONS = frozenset({'td-r0-s3', 'td-r1-s3', 'td-r2-s3'})
 S3_QUESTION_COUNTS = {**{f'td{n}-s3': (6 if n == 1 else 7) for n in range(8)},
                       **{f'controle-td{n}-s3': 7 for n in range(1, 8)},
-                      **{name: 4 for name in STRICT_REVISIONS}}
+                      **{name: 4 for name in STRICT_REVISIONS},
+                      'controle-durees-s3': 5}
 STRICT_S3 = frozenset(S3_QUESTION_COUNTS)
 S1_QUESTION_COUNTS = {f'td{n}-s1': count for n, count in enumerate((6, 7, 6, 7, 6, 6, 7), 1)}
 S1_EXPANSION_IDS = frozenset(f'td{n}-{part}-s1' for n in (3, 4, 5, 6) for part in ('one', 'bis', 'ter'))

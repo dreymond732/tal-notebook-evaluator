@@ -1,0 +1,12 @@
+{
+  "epreuve": "S3-DUREES-FREN-2",
+  "numero": "000732",
+  "decisions": {"A": "HORS", "B": "ACCORD", "C": "ALERTE"},
+  "extraction": {"fr": [[1], [17]], "en": [[1], [13]], "casse": [[8], [12]], "lignes": [[2], [9]], "compact": [[8], [11]], "ordre": [[7, 3], [2, 2, 6]]},
+  "classification": {"hors": ["HORS", "HORS"], "accord": ["ACCORD", "ACCORD"], "ancienne": ["ALERTE", "ALERTE"], "autre": ["ALERTE", "ALERTE"]},
+  "bilan": {"HORS": 206, "ACCORD": 70, "ALERTE": 24},
+  "alertes": ["R015", "R026", "R035", "R048", "R050", "R054", "R055", "R057", "R098", "R105", "R126", "R134", "R150", "R171", "R196", "R198", "R208", "R215", "R221", "R222", "R237", "R255", "R260", "R298"],
+  "revisions": 94,
+  "preuve": {"id": "R196", "listes": [[4, 7], [7, 4], [4, 7]]},
+  "seuils": {"selection_temoin": ["A", "B"], "nombre_calcule": 276, "nombre_releve": 276, "id": "R074", "expression_fr": "au moins", "etiquette_fr": "minimum", "expression_en": "up to", "etiquette_en": "maximum"}
+}

@@ -40,7 +40,8 @@
                 <thead>
                     <tr>
                         <th>Point de Contrôle</th>
-                        <th>Votre Résultat</th>
+                        <th>{{ 'Réponse trouvée' if attendus_sur_ecart else 'Votre Résultat' }}</th>
+                        {% if attendus_sur_ecart %}<th>Attendu en cas d’écart</th>{% endif %}
                         <th class="status">Validation</th>
                         <th>Barème</th>
                     </tr>
@@ -50,6 +51,7 @@
                     <tr>
                         <td>{{ d.check }}</td>
                         <td><code style="background: #eee; padding: 2px 5px;">{{ d.student_answer | safe }}</code></td>
+                        {% if attendus_sur_ecart %}<td>{% if d.status != '✅' %}{{ d.correct_answer }}{% endif %}</td>{% endif %}
                         <td class="status">{{ '✅' if d.status == '✅' else '❌' }}</td>
                         <td>{{ "%.2f"|format(d.points) }} / {{ "%.2f"|format(d.max_points) }}</td>
                     </tr>
@@ -58,9 +60,11 @@
             </table>
 
             <div class="final-score">NOTE : {{ "%.2f"|format(score) }} / {{ max_score }}</div>
+            {% if not attendus_sur_ecart %}
             <p style="text-align: center; margin-top: 20px; color: #666; font-style: italic;">
                 Les solutions ne sont pas disponibles pour ce mode d'évaluation.
             </p>
+            {% endif %}
         {% else %}
             <div style="text-align: center; padding: 50px; border: 3px double #ddd;">
                 <form method="post" enctype="multipart/form-data">

@@ -39,7 +39,7 @@ class SemesterNavigationTests(unittest.TestCase):
                                  [prefix + '/semestre/' + s for s in ('S1', 'S2', 'S3')])
                 self.assertFalse(home.select('a[href*="/eval/"]'))
                 reached = []
-                for semester, count in [('S1', 17), ('S2', 6), ('S3', 19)]:
+                for semester, count in [('S1', 17), ('S2', 6), ('S3', 20)]:
                     page = self.page('/semestre/' + semester, prefix)
                     self.assertIn(semester, page.h1.text)
                     self.assertEqual(page.select_one('nav a')['href'], prefix + '/')

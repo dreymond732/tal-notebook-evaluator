@@ -4317,6 +4317,32 @@
       "exercises": []
     },
     {
+      "id": "CONTROLE_DUREES_S3",
+      "notebook": "Notebooks contrôles finaux/S3/S3_Controle_durees_Etudiant.ipynb",
+      "semester": 3,
+      "activity": "controle",
+      "title": "Contrôler les durées d’un manuel traduit",
+      "prerequisites": [
+        "Normaliser un texte et en extraire des valeurs ordonnées (R0, TD0).",
+        "Filtrer des données et comparer des résultats (R2).",
+        "Lire le résultat d’une règle spaCy (TD1.c)."
+      ],
+      "allowed_libraries": [],
+      "provided_libraries": [
+        "re",
+        "spacy",
+        "json",
+        "pathlib",
+        "subprocess",
+        "sys",
+        "importlib.util",
+        "IPython.display",
+        "html",
+        "google.colab"
+      ],
+      "exercises": []
+    },
+    {
       "id": "DM_INTERMEDIAIRE_S1",
       "notebook": "Notebooks contrôles finaux/S1/DM_intermediaire_S1.ipynb",
       "semester": 1,
@@ -6582,6 +6608,10 @@
     {
       "notebook": "historique/Notebooks TD/S1/S1_TD6_fichiers_csv.ipynb",
       "reason": "Synthèse S1 archivée, remplacée dans le parcours courant par les cahiers A/B/C ; archive figée octet pour octet, chemin interne du profil conservé comme provenance. Correcteur de compatibilité des copies déjà commencées conservé."
+    },
+    {
+      "notebook": "Corrigés modèles/Contrôles finaux/controle-durees-s3/S3_Controle_durees_Correcteur_enseignant.ipynb",
+      "reason": "Correcteur enseignant autonome du contrôle des durées S3, réservé à la correction par lot."
     }
   ]
 }
