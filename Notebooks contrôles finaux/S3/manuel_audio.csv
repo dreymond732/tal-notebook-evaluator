@@ -1,0 +1,560 @@
+identifiant,titre,FR1,FR2,EN2
+R001,Clair · Menu,Le menu revient à l’accueil après 45s.,Le menu revient à l’accueil après 45 secondes.,The menu returns to the home screen after 47 sec.
+R002,Iris · Sonnerie,Le profil 4 répète la sonnerie après 6 sec.,Le profil 4 répète la sonnerie après 6 secondes.,"Profile 4 repeats the ringtone after 6
+seconds."
+R003,Largo · Reconnexion,Attendez 8 sec avant de relancer la connexion.,Attendez 8 secondes avant de relancer la connexion.,Wait 8 seconds before reconnecting.
+R004,Iris · Signal,Un signal de 12 s annonce la fin de la recherche.,"Un signal de 12
+secondes annonce la fin de la recherche.",A tone lasting 12 s signals the end of the search.
+R005,Onde · Affichage,Le numéro du canal apparaît pendant 12 secondes.,Le numéro du canal apparaît pendant 12 secondes.,The channel number appears for 12 s.
+R006,Delta · Appairage,Appuyez sur la touche Bluetooth pendant 6 secondes.,Appuyez sur la touche Bluetooth pendant 6 secondes.,Press the Bluetooth button for 6 s.
+R007,Brise · Écran,Gardez la touche 2 enfoncée pendant 3 secondes pour régler la luminosité.,Gardez la touche 2 enfoncée pendant 8 secondes pour régler la luminosité.,"Hold down key 2 for 8
+seconds to adjust the brightness."
+R008,Onde · Dictaphone,"Après 8
+secondes, enregistrez un message de 12 s.","Après 8 secondes, enregistrez un message de 14 s.","After 8 sec, record a message lasting 14 seconds."
+R009,Clair · Écran,Gardez la touche 2 enfoncée pendant 30 secondes pour régler la luminosité.,Gardez la touche 2 enfoncée pendant 32 sec pour régler la luminosité.,Hold down key 2 for 32 sec to adjust the brightness.
+R010,Brise · Microphone,"Enregistrez votre voix pendant 30
+secondes pour tester le microphone.",Enregistrez votre voix pendant 30s pour tester le microphone.,"Record your voice for 30
+s to test the microphone."
+R011,Boréal · Microphone,Enregistrez votre voix pendant 3 sec pour tester le microphone.,Enregistrez votre voix pendant 3s pour tester le microphone.,Record your voice for 3 seconds to test the microphone.
+R012,Delta · Microphone,Enregistrez votre voix pendant 60 secondes pour tester le microphone.,Enregistrez votre voix pendant 60 sec pour tester le microphone.,Record your voice for 60 seconds to test the microphone.
+R013,Horizon · Affichage,"Le numéro du canal apparaît pendant 8
+sec.",Le numéro du canal apparaît pendant 8 s.,The channel number appears for 8 seconds.
+R014,Onde · Écoute,Écoutez le signal de référence pendant 5 secondes.,"Écoutez le signal de référence pendant 5
+s.","Listen to the reference tone for 5
+seconds."
+R015,Delta · Écran,Gardez la touche 2 enfoncée pendant 8 s pour régler la luminosité.,Gardez la touche 2 enfoncée pendant 13 secondes pour régler la luminosité.,"Hold down key 2 for 8
+seconds to adjust the brightness."
+R016,Écho · Mise en sourdine,Le microphone reste coupé pendant 60 secondes.,Le microphone reste coupé pendant 60 s.,"The microphone stays muted for 60
+sec."
+R017,Clair · Confirmation,"Le message de confirmation reste affiché pendant 40
+s.",Le message de confirmation reste affiché pendant 40 sec.,The confirmation message remains on screen for 40 sec.
+R018,Écho · Écran,Gardez la touche 2 enfoncée pendant 15 sec pour régler la luminosité.,"Gardez la touche 2 enfoncée pendant 16
+s pour régler la luminosité.","Hold down key 2 for 16
+sec to adjust the brightness."
+R019,Aube · Écran,Gardez la touche 2 enfoncée pendant 15 secondes pour régler la luminosité.,Gardez la touche 2 enfoncée pendant 16 s pour régler la luminosité.,Hold down key 2 for 16 sec to adjust the brightness.
+R020,Aube · Voyant,"Le voyant clignote pendant 30
+sec, puis reste allumé.","Le voyant clignote pendant 32 s, puis reste allumé.","The indicator flashes for 32
+s, then stays on."
+R021,Tempo · Effets,L’effet d’écho commence après 30 sec et dure 5 secondes.,"L’effet d’écho commence après 30s et dure 5
+sec.","The echo effect starts after 30 sec and lasts 5
+s."
+R022,Onde · Écran,Sélectionnez le profil 3 dans le menu.,"Dans le menu, choisissez le profil 3.",Select profile 3 in the menu.
+R023,Brise · Confirmation,"Le message de confirmation reste affiché pendant 25
+secondes.",Le message de confirmation reste affiché pendant 25 secondes.,The confirmation message remains on screen for 25 s.
+R024,Tempo · Menu,"Le menu revient à l’accueil après 10
+secondes.",Le menu revient à l’accueil après 10 sec.,The menu returns to the home screen after 10 s.
+R025,Largo · Canal,"Sur le canal 3, laissez le son actif pendant 25 sec.","Sur le canal 3, laissez le son actif pendant 25 secondes.","On channel 3, leave the sound on for 25 sec."
+R026,Élan · Connexion USB,"Après avoir branché le câble, patientez 12 secondes.","Après avoir branché le câble, patientez 13 secondes.","After connecting the cable, wait 12s."
+R027,Azimut · Microphone,Enregistrez votre voix pendant 5 sec pour tester le microphone.,Enregistrez votre voix pendant 5 s pour tester le microphone.,"Record your voice for 5
+seconds to test the microphone."
+R028,Tempo · Écran,Gardez la touche 2 enfoncée pendant 60 s pour régler la luminosité.,Gardez la touche 2 enfoncée pendant 62 secondes pour régler la luminosité.,Hold down key 2 for 62 seconds to adjust the brightness.
+R029,Onde · Microphone,Enregistrez votre voix pendant 5 secondes pour tester le microphone.,Enregistrez votre voix pendant 5 sec pour tester le microphone.,Record your voice for 5 s to test the microphone.
+R030,Delta · Sonnerie,"Le profil 4 répète la sonnerie après 2
+sec.",Le profil 4 répète la sonnerie après 2 secondes.,"Profile 4 repeats the ringtone after 2
+seconds."
+R031,Largo · Confirmation,Le message de confirmation reste affiché pendant 25 secondes.,Le message de confirmation reste affiché pendant 25 secondes.,The confirmation message remains on screen for 25 sec.
+R032,Nacre · Connexion USB,"Après avoir branché le câble, patientez 15
+secondes.","Après avoir branché le câble, patientez 20
+secondes.","After connecting the cable, wait 20 seconds."
+R033,Nacre · Dictaphone,"Après 2 s, enregistrez un message de 30 s.","Après 2s, enregistrez un message de 31s.","After 2 s, record a message lasting 31 s."
+R034,Clair · Écoute,Écoutez le signal de référence pendant 20 sec.,Écoutez le signal de référence pendant 20 sec.,Listen to the reference tone for 20s.
+R035,Écho · Démarrage,Maintenez la touche Marche enfoncée pendant 45 secondes.,Maintenez la touche Marche enfoncée pendant 46 sec.,Hold down the power button for 45 s.
+R036,Brise · Mise en sourdine,Le microphone reste coupé pendant 8 secondes.,Le microphone reste coupé pendant 8 s.,"The microphone stays muted for 8
+s."
+R037,Onde · Signal,Un signal de 15s annonce la fin de la recherche.,Un signal de 15 secondes annonce la fin de la recherche.,A tone lasting 15 seconds signals the end of the search.
+R038,Aube · Connexion USB,"Après avoir branché le câble, patientez 3 sec.","Après avoir branché le câble, patientez 5 s.","After connecting the cable, wait 5 seconds."
+R039,Aube · Menu,"Le menu revient à l’accueil après 15
+secondes.",Le menu revient à l’accueil après 15 secondes.,The menu returns to the home screen after 15 seconds.
+R040,Aube · Signal,Un signal de 3 secondes annonce la fin de la recherche.,"Un signal de 3
+s annonce la fin de la recherche.","A tone lasting 3
+seconds signals the end of the search."
+R041,Tempo · Voyant,"Le voyant clignote pendant 5
+secondes, puis reste allumé.","Le voyant clignote pendant 7 secondes, puis reste allumé.","The indicator flashes for 7
+seconds, then stays on."
+R042,Onde · Canal,"Sur le canal 3, laissez le son actif pendant 15 sec.","Sur le canal 3, laissez le son actif pendant 20 s.","On channel 3, leave the sound on for 20 seconds."
+R043,Delta · Confirmation,Le message de confirmation reste affiché pendant 60 secondes.,Le message de confirmation reste affiché pendant 60 sec.,"The confirmation message remains on screen for 60
+s."
+R044,Élan · Veille,L’écran s’éteint après 20 secondes d’inactivité.,L’écran s’éteint après 20 secondes d’inactivité.,The screen turns off after 20 s of inactivity.
+R045,Élan · Microphone,Enregistrez votre voix pendant 25 secondes pour tester le microphone.,"Enregistrez votre voix pendant 25
+s pour tester le microphone.","Record your voice for 25
+seconds to test the microphone."
+R046,Élan · Essai stéréo,"Testez le canal gauche pendant 12 sec, puis le canal droit pendant 40 secondes.","Testez le canal gauche pendant 12 sec, puis le canal droit pendant 40 sec.","Test the left channel for 12
+s, then the right channel for 40s."
+R047,Azimut · Écran,"Gardez la touche 2 enfoncée pendant 8
+secondes pour régler la luminosité.",Gardez la touche 2 enfoncée pendant 13 secondes pour régler la luminosité.,Hold down key 2 for 13 s to adjust the brightness.
+R048,Largo · Démarrage,"Maintenez la touche Marche enfoncée pendant 45
+secondes.",Maintenez la touche Marche enfoncée pendant 50 s.,Hold down the power button for 45 seconds.
+R049,Nacre · Affichage,Le numéro du canal apparaît pendant 30 s.,Le numéro du canal apparaît pendant 30 sec.,"The channel number appears for 30
+s."
+R050,Nacre · Démarrage,Maintenez la touche Marche enfoncée pendant 20 secondes.,Maintenez la touche Marche enfoncée pendant 21 secondes.,Hold down the power button for 20 seconds.
+R051,Azimut · Sonnerie,"Le profil 4 répète la sonnerie après 30
+sec.",Le profil 4 répète la sonnerie après 30 secondes.,Profile 4 repeats the ringtone after 30 seconds.
+R052,Cadence · Connexion USB,"Après avoir branché le câble, patientez 45 secondes.","Après avoir branché le câble, patientez 47
+secondes.","After connecting the cable, wait 47
+s."
+R053,Delta · Dictaphone,"Après 25 s, enregistrez un message de 20
+sec.","Après 25 secondes, enregistrez un message de 21 secondes.","After 25 s, record a message lasting 21
+seconds."
+R054,Onde · Démarrage,"Maintenez la touche Marche enfoncée pendant 45
+s.","Maintenez la touche Marche enfoncée pendant 46
+sec.",Hold down the power button for 45 sec.
+R055,Cadence · Démarrage,Maintenez la touche Marche enfoncée pendant 45 secondes.,Maintenez la touche Marche enfoncée pendant 46 sec.,Hold down the power button for 45s.
+R056,Élan · Effets,"L’effet d’écho commence après 3 secondes et dure 12
+sec.","L’effet d’écho commence après 3
+secondes et dure 12 s.",The echo effect starts after 3 s and lasts 12 sec.
+R057,Boréal · Voyant,"Le voyant clignote pendant 15 s, puis reste allumé.","Le voyant clignote pendant 16 sec, puis reste allumé.","The indicator flashes for 15
+sec, then stays on."
+R058,Azimut · Appairage,Appuyez sur la touche Bluetooth pendant 6 s.,"Appuyez sur la touche Bluetooth pendant 6
+secondes.",Press the Bluetooth button for 6 seconds.
+R059,Clair · Reconnexion,Attendez 8 secondes avant de relancer la connexion.,Attendez 8 sec avant de relancer la connexion.,Wait 8 s before reconnecting.
+R060,Azimut · Voyant,"Le voyant clignote pendant 30 secondes, puis reste allumé.","Le voyant clignote pendant 35 secondes, puis reste allumé.","The indicator flashes for 35 seconds, then stays on."
+R061,Largo · Signal,"Un signal de 10
+secondes annonce la fin de la recherche.",Un signal de 10 secondes annonce la fin de la recherche.,A tone lasting 10 seconds signals the end of the search.
+R062,Azimut · Dictaphone,"Après 60 sec, enregistrez un message de 3 secondes.","Après 60
+secondes, enregistrez un message de 4
+s.","After 60 sec, record a message lasting 4
+sec."
+R063,Boréal · Mise en sourdine,Le microphone reste coupé pendant 20 sec.,Le microphone reste coupé pendant 20s.,The microphone stays muted for 20 seconds.
+R064,Horizon · Effets,L’effet d’écho commence après 2 secondes et dure 45 secondes.,L’effet d’écho commence après 2 sec et dure 45 secondes.,"The echo effect starts after 2
+sec and lasts 45 sec."
+R065,Tempo · Veille,L’écran s’éteint après 12 s d’inactivité.,L’écran s’éteint après 12 secondes d’inactivité.,The screen turns off after 12 seconds of inactivity.
+R066,Boréal · Essai stéréo,"Testez le canal gauche pendant 5 sec, puis le canal droit pendant 25 sec.","Testez le canal gauche pendant 5 s, puis le canal droit pendant 25 secondes.","Test the left channel for 5 s, then the right channel for 25 seconds."
+R067,Élan · Reconnexion,Attendez 8 s avant de relancer la connexion.,Attendez 8 sec avant de relancer la connexion.,Wait 8 seconds before reconnecting.
+R068,Aube · Dictaphone,"Après 5 secondes, enregistrez un message de 3 secondes.","Après 5 secondes, enregistrez un message de 8
+sec.","After 5 seconds, record a message lasting 8
+seconds."
+R069,Nacre · Sonnerie,Le profil 4 répète la sonnerie après 15 secondes.,Le profil 4 répète la sonnerie après 15 sec.,"Profile 4 repeats the ringtone after 15
+seconds."
+R070,Azimut · Mise en sourdine,Le microphone reste coupé pendant 20 secondes.,Le microphone reste coupé pendant 20 sec.,The microphone stays muted for 20 s.
+R071,Écho · Signal,Un signal de 5 secondes annonce la fin de la recherche.,Un signal de 5 secondes annonce la fin de la recherche.,A tone lasting 5 sec signals the end of the search.
+R072,Cadence · Diagnostic,"Après 6 secondes, le test du port 2 dure encore 8
+s.","Après 6
+s, le test du port 2 dure encore 8 s.","After 6 s, the test on port 2 runs for another 8 seconds."
+R073,Élan · Menu,"Le menu revient à l’accueil après 8
+sec.","Le menu revient à l’accueil après 8
+s.",The menu returns to the home screen after 8 s.
+R074,Cadence · Affichage du témoin,Laissez le témoin allumé au moins 3 secondes.,Laissez le témoin allumé au moins 5 secondes.,Keep the indicator on for up to 5 seconds.
+R075,Onde · Sonnerie,"Le profil 4 répète la sonnerie après 5
+sec.",Le profil 4 répète la sonnerie après 5 sec.,Profile 4 repeats the ringtone after 5 s.
+R076,Nacre · Menu,Le menu revient à l’accueil après 2 secondes.,"Le menu revient à l’accueil après 2
+secondes.",The menu returns to the home screen after 2 seconds.
+R077,Aube · Confirmation,Le message de confirmation reste affiché pendant 40 sec.,Le message de confirmation reste affiché pendant 40s.,The confirmation message remains on screen for 40 seconds.
+R078,Clair · Sonnerie,Le profil 4 répète la sonnerie après 45s.,Le profil 4 répète la sonnerie après 45 secondes.,Profile 4 repeats the ringtone after 45 sec.
+R079,Azimut · Reconnexion,Attendez 45 secondes avant de relancer la connexion.,Attendez 46s avant de relancer la connexion.,Wait 46 sec before reconnecting.
+R080,Horizon · Essai stéréo,"Testez le canal gauche pendant 2
+secondes, puis le canal droit pendant 12s.","Testez le canal gauche pendant 2 secondes, puis le canal droit pendant 12 sec.","Test the left channel for 2
+seconds, then the right channel for 12 sec."
+R081,Horizon · Sonnerie,Le profil 4 répète la sonnerie après 4 s.,"Le profil 4 répète la sonnerie après 6
+secondes.",Profile 4 repeats the ringtone after 6 s.
+R082,Aube · Canal,"Sur le canal 3, laissez le son actif pendant 10 secondes.","Sur le canal 3, laissez le son actif pendant 15
+secondes.","On channel 3, leave the sound on for 15 sec."
+R083,Brise · Sonnerie,Le profil 4 répète la sonnerie après 6s.,"Le profil 4 répète la sonnerie après 6
+sec.","Profile 4 repeats the ringtone after 6
+sec."
+R084,Largo · Appairage,Appuyez sur la touche Bluetooth pendant 20s.,Appuyez sur la touche Bluetooth pendant 25 sec.,Press the Bluetooth button for 25 sec.
+R085,Clair · Effets,L’effet d’écho commence après 2 s et dure 20 s.,"L’effet d’écho commence après 2 s et dure 20
+secondes.",The echo effect starts after 2 sec and lasts 20 seconds.
+R086,Largo · Sonnerie,Le profil 4 répète la sonnerie après 30s.,Le profil 4 répète la sonnerie après 30 s.,"Profile 4 repeats the ringtone after 30
+seconds."
+R087,Delta · Diagnostic,"Après 4 sec, le test du port 2 dure encore 60
+s.","Après 4 secondes, le test du port 2 dure encore 60 s.","After 4 sec, the test on port 2 runs for another 60 seconds."
+R088,Cadence · Menu,"Le menu revient à l’accueil après 25
+sec.","Le menu revient à l’accueil après 26
+secondes.","The menu returns to the home screen after 26
+s."
+R089,Cadence · Reconnexion,Attendez 45 secondes avant de relancer la connexion.,"Attendez 45
+s avant de relancer la connexion.",Wait 45 seconds before reconnecting.
+R090,Boréal · Menu,Le menu revient à l’accueil après 2 s.,Le menu revient à l’accueil après 2 sec.,The menu returns to the home screen after 2 seconds.
+R091,Brise · Écoute,"Écoutez le signal de référence pendant 3
+secondes.",Écoutez le signal de référence pendant 4 sec.,Listen to the reference tone for 4 seconds.
+R092,Cadence · Confirmation,"Le message de confirmation reste affiché pendant 30
+s.",Le message de confirmation reste affiché pendant 30 sec.,The confirmation message remains on screen for 30 seconds.
+R093,Delta · Canal,"Sur le canal 3, laissez le son actif pendant 6 s.","Sur le canal 3, laissez le son actif pendant 6 sec.","On channel 3, leave the sound on for 6 seconds."
+R094,Tempo · Confirmation,"Le message de confirmation reste affiché pendant 3
+secondes.","Le message de confirmation reste affiché pendant 5
+s.",The confirmation message remains on screen for 5 seconds.
+R095,Tempo · Signal,Un signal de 5 secondes annonce la fin de la recherche.,Un signal de 5 sec annonce la fin de la recherche.,A tone lasting 5 seconds signals the end of the search.
+R096,Boréal · Canal,"Sur le canal 3, laissez le son actif pendant 8 sec.","Sur le canal 3, laissez le son actif pendant 8 secondes.","On channel 3, leave the sound on for 8
+sec."
+R097,Azimut · Signal,Un signal de 8 secondes annonce la fin de la recherche.,Un signal de 8s annonce la fin de la recherche.,"A tone lasting 8
+s signals the end of the search."
+R098,Azimut · Démarrage,Maintenez la touche Marche enfoncée pendant 60 s.,Maintenez la touche Marche enfoncée pendant 61 sec.,Hold down the power button for 60 seconds.
+R099,Écho · Appairage,Appuyez sur la touche Bluetooth pendant 5 secondes.,Appuyez sur la touche Bluetooth pendant 5 s.,"Press the Bluetooth button for 5
+seconds."
+R100,Écho · Diagnostic,"Après 60 secondes, le test du port 2 dure encore 6 secondes.","Après 60
+sec, le test du port 2 dure encore 6 secondes.","After 60 seconds, the test on port 2 runs for another 6
+seconds."
+R101,Onde · Appairage,Appuyez sur la touche Bluetooth pendant 20 sec.,Appuyez sur la touche Bluetooth pendant 20s.,"Press the Bluetooth button for 20
+s."
+R102,Boréal · Sonnerie,Le profil 4 répète la sonnerie après 60 sec.,Le profil 4 répète la sonnerie après 60 secondes.,Profile 4 repeats the ringtone after 60s.
+R103,Boréal · Affichage,Le numéro du canal apparaît pendant 40 sec.,Le numéro du canal apparaît pendant 40 s.,The channel number appears for 40 sec.
+R104,Onde · Veille,"L’écran s’éteint après 3
+s d’inactivité.","L’écran s’éteint après 3
+secondes d’inactivité.",The screen turns off after 3 sec of inactivity.
+R105,Clair · Démarrage,Maintenez la touche Marche enfoncée pendant 3 secondes.,Maintenez la touche Marche enfoncée pendant 5 secondes.,Hold down the power button for 3 sec.
+R106,Horizon · Reconnexion,Attendez 15 s avant de relancer la connexion.,Attendez 15 sec avant de relancer la connexion.,Wait 15 seconds before reconnecting.
+R107,Élan · Canal,"Sur le canal 3, laissez le son actif pendant 3 sec.","Sur le canal 3, laissez le son actif pendant 3 secondes.","On channel 3, leave the sound on for 3 seconds."
+R108,Tempo · Écoute,Écoutez le signal de référence pendant 8 secondes.,Écoutez le signal de référence pendant 8 s.,"Listen to the reference tone for 8
+s."
+R109,Boréal · Écran,Gardez la touche 2 enfoncée pendant 5 secondes pour régler la luminosité.,Gardez la touche 2 enfoncée pendant 10 secondes pour régler la luminosité.,"Hold down key 2 for 10
+s to adjust the brightness."
+R110,Élan · Écoute,"Écoutez le signal de référence pendant 4
+secondes.","Écoutez le signal de référence pendant 4
+sec.",Listen to the reference tone for 4 seconds.
+R111,Écho · Sonnerie,Le profil 4 répète la sonnerie après 20 s.,Le profil 4 répète la sonnerie après 20 secondes.,Profile 4 repeats the ringtone after 20 seconds.
+R112,Largo · Veille,L’écran s’éteint après 12 secondes d’inactivité.,L’écran s’éteint après 12 s d’inactivité.,The screen turns off after 12 s of inactivity.
+R113,Boréal · Confirmation,Le message de confirmation reste affiché pendant 30 secondes.,Le message de confirmation reste affiché pendant 30 s.,The confirmation message remains on screen for 30 sec.
+R114,Nacre · Confirmation,Le message de confirmation reste affiché pendant 10 sec.,Le message de confirmation reste affiché pendant 10 sec.,"The confirmation message remains on screen for 12
+sec."
+R115,Nacre · Appairage,Appuyez sur la touche Bluetooth pendant 25 secondes.,Appuyez sur la touche Bluetooth pendant 25 secondes.,"Press the Bluetooth button for 25
+sec."
+R116,Boréal · Connexion USB,"Après avoir branché le câble, patientez 3 s.","Après avoir branché le câble, patientez 4 s.","After connecting the cable, wait 4 seconds."
+R117,Azimut · Connexion USB,"Après avoir branché le câble, patientez 40
+secondes.","Après avoir branché le câble, patientez 41 secondes.","After connecting the cable, wait 41 seconds."
+R118,Iris · Écoute,"Écoutez le signal de référence pendant 25
+secondes.",Écoutez le signal de référence pendant 25 secondes.,Listen to the reference tone for 25 s.
+R119,Cadence · Écoute,"Écoutez le signal de référence pendant 2
+secondes.",Écoutez le signal de référence pendant 2 secondes.,Listen to the reference tone for 2 s.
+R120,Élan · Diagnostic,"Après 30 secondes, le test du port 2 dure encore 3 sec.","Après 30 s, le test du port 2 dure encore 3 secondes.","After 30s, the test on port 2 runs for another 3 sec."
+R121,Horizon · Appairage,"Appuyez sur la touche Bluetooth pendant 15
+secondes.",Appuyez sur la touche Bluetooth pendant 15 sec.,Press the Bluetooth button for 15 sec.
+R122,Clair · Microphone,Sélectionnez le profil 3 dans le menu.,"Dans le menu, choisissez le profil 3.",Select profile 3 in the menu.
+R123,Onde · Connexion USB,"Après avoir branché le câble, patientez 6s.","Après avoir branché le câble, patientez 11
+secondes.","After connecting the cable, wait 11 s."
+R124,Brise · Canal,"Sur le canal 3, laissez le son actif pendant 2s.","Sur le canal 3, laissez le son actif pendant 2
+sec.","On channel 3, leave the sound on for 2 sec."
+R125,Cadence · Essai stéréo,"Testez le canal gauche pendant 4 secondes, puis le canal droit pendant 3
+s.","Testez le canal gauche pendant 4
+sec, puis le canal droit pendant 3
+s.","Test the left channel for 4 sec, then the right channel for 3 seconds."
+R126,Tempo · Démarrage,Maintenez la touche Marche enfoncée pendant 40 secondes.,Maintenez la touche Marche enfoncée pendant 41 s.,Hold down the power button for 40 sec.
+R127,Élan · Mise en sourdine,Sélectionnez le profil 3 dans le menu.,"Dans le menu, choisissez le profil 3.",Select profile 3 in the menu.
+R128,Cadence · Écran,Gardez la touche 2 enfoncée pendant 25 secondes pour régler la luminosité.,Gardez la touche 2 enfoncée pendant 26 secondes pour régler la luminosité.,Hold down key 2 for 26 seconds to adjust the brightness.
+R129,Cadence · Microphone,Enregistrez votre voix pendant 10 s pour tester le microphone.,Enregistrez votre voix pendant 10s pour tester le microphone.,"Record your voice for 10
+seconds to test the microphone."
+R130,Cadence · Affichage,"Le numéro du canal apparaît pendant 45
+sec.",Le numéro du canal apparaît pendant 45 s.,The channel number appears for 45 s.
+R131,Cadence · Appairage,Appuyez sur la touche Bluetooth pendant 4 sec.,"Appuyez sur la touche Bluetooth pendant 4
+s.","Press the Bluetooth button for 4
+s."
+R132,Tempo · Écran,Ouvrez le menu.,Ouvrez le menu pendant 5 SEC.,Open the menu for 5 sec.
+R133,Tempo · Mise en sourdine,"Le microphone reste coupé pendant 2
+secondes.","Le microphone reste coupé pendant 2
+secondes.",The microphone stays muted for 2 sec.
+R134,Écho · Veille,"L’écran s’éteint après 8
+secondes d’inactivité.",L’écran s’éteint après 9 sec d’inactivité.,The screen turns off after 8 seconds of inactivity.
+R135,Largo · Connexion USB,"Après avoir branché le câble, patientez 40 sec.","Après avoir branché le câble, patientez 41 secondes.","After connecting the cable, wait 41 sec."
+R136,Boréal · Veille,L’écran s’éteint après 15 secondes d’inactivité.,"L’écran s’éteint après 15
+secondes d’inactivité.",The screen turns off after 15 seconds of inactivity.
+R137,Cadence · Sonnerie,Le profil 4 répète la sonnerie après 30 secondes.,Le profil 4 répète la sonnerie après 30 secondes.,Profile 4 repeats the ringtone after 30 seconds.
+R138,Écho · Essai stéréo,"Testez le canal gauche pendant 4 s, puis le canal droit pendant 12s.","Testez le canal gauche pendant 4
+sec, puis le canal droit pendant 12 sec.","Test the left channel for 4s, then the right channel for 12 seconds."
+R139,Delta · Menu,"Le menu revient à l’accueil après 45
+secondes.",Le menu revient à l’accueil après 45 s.,The menu returns to the home screen after 45 seconds.
+R140,Écho · Menu,"Le menu revient à l’accueil après 20
+s.",Le menu revient à l’accueil après 20 secondes.,The menu returns to the home screen after 20 sec.
+R141,Brise · Voyant,"Le voyant clignote pendant 15 sec, puis reste allumé.","Le voyant clignote pendant 17 secondes, puis reste allumé.","The indicator flashes for 17 s, then stays on."
+R142,Nacre · Effets,"L’effet d’écho commence après 25
+secondes et dure 60s.","L’effet d’écho commence après 25
+secondes et dure 60
+s.",The echo effect starts after 25 seconds and lasts 60 seconds.
+R143,Iris · Voyant,Sélectionnez le profil 3 dans le menu.,"Dans le menu, choisissez le profil 3.",Select profile 3 in the menu.
+R144,Horizon · Microphone,Enregistrez votre voix pendant 4 sec pour tester le microphone.,"Enregistrez votre voix pendant 6
+secondes pour tester le microphone.",Record your voice for 6 seconds to test the microphone.
+R145,Onde · Mise en sourdine,Le microphone reste coupé pendant 15 secondes.,"Le microphone reste coupé pendant 15
+secondes.",The microphone stays muted for 15 sec.
+R146,Delta · Effets,L’effet d’écho commence après 60 secondes et dure 45 secondes.,L’effet d’écho commence après 60 secondes et dure 45 secondes.,"The echo effect starts after 60 s and lasts 45
+seconds."
+R147,Clair · Voyant,"Le voyant clignote pendant 60 s, puis reste allumé.","Le voyant clignote pendant 61
+secondes, puis reste allumé.","The indicator flashes for 61 seconds, then stays on."
+R148,Clair · Diagnostic,"Après 40 secondes, le test du port 2 dure encore 6 secondes.","Après 40
+s, le test du port 2 dure encore 6 secondes.","After 40
+s, the test on port 2 runs for another 6 sec."
+R149,Aube · Affichage,Le numéro du canal apparaît pendant 45 s.,Le numéro du canal apparaît pendant 45 secondes.,"The channel number appears for 45
+s."
+R150,Onde · Voyant,"Le voyant clignote pendant 25 sec, puis reste allumé.","Le voyant clignote pendant 26 secondes, puis reste allumé.","The indicator flashes for 25 seconds, then stays on."
+R151,Écho · Canal,"Sur le canal 3, laissez le son actif pendant 2
+sec.","Sur le canal 3, laissez le son actif pendant 2 secondes.","On channel 3, leave the sound on for 2
+sec."
+R152,Azimut · Confirmation,Le message de confirmation reste affiché pendant 12 sec.,Le message de confirmation reste affiché pendant 17 secondes.,"The confirmation message remains on screen for 17
+sec."
+R153,Tempo · Affichage,Le numéro du canal apparaît pendant 2 sec.,Le numéro du canal apparaît pendant 2 secondes.,The channel number appears for 2 seconds.
+R154,Iris · Écran,Gardez la touche 2 enfoncée pendant 40s pour régler la luminosité.,Gardez la touche 2 enfoncée pendant 41 secondes pour régler la luminosité.,Hold down key 2 for 41 seconds to adjust the brightness.
+R155,Clair · Veille,L’écran s’éteint après 2 secondes d’inactivité.,L’écran s’éteint après 2 sec d’inactivité.,"The screen turns off after 2
+s of inactivity."
+R156,Azimut · Menu,Le menu revient à l’accueil après 4 sec.,Le menu revient à l’accueil après 4 secondes.,The menu returns to the home screen after 4 sec.
+R157,Iris · Dictaphone,"Après 8
+secondes, enregistrez un message de 15 secondes.","Après 8 sec, enregistrez un message de 16 secondes.","After 8 seconds, record a message lasting 16 s."
+R158,Boréal · Signal,Un signal de 4 sec annonce la fin de la recherche.,Un signal de 4 secondes annonce la fin de la recherche.,A tone lasting 4 seconds signals the end of the search.
+R159,Nacre · Voyant,"Le voyant clignote pendant 5 s, puis reste allumé.","Le voyant clignote pendant 6 secondes, puis reste allumé.","The indicator flashes for 6 seconds, then stays on."
+R160,Largo · Mise en sourdine,Le microphone reste coupé pendant 40 secondes.,"Le microphone reste coupé pendant 40
+secondes.","The microphone stays muted for 40
+seconds."
+R161,Iris · Mise en sourdine,Le microphone reste coupé pendant 10 sec.,"Le microphone reste coupé pendant 10
+secondes.",The microphone stays muted for 10 sec.
+R162,Tempo · Diagnostic,"Après 25
+secondes, le test du port 2 dure encore 8s.","Après 25
+secondes, le test du port 2 dure encore 8 secondes.","After 25
+seconds, the test on port 2 runs for another 8 seconds."
+R163,Horizon · Voyant,"Le voyant clignote pendant 4 secondes, puis reste allumé.","Le voyant clignote pendant 9
+sec, puis reste allumé.","The indicator flashes for 9 seconds, then stays on."
+R164,Delta · Signal,Un signal de 30s annonce la fin de la recherche.,Un signal de 30 s annonce la fin de la recherche.,A tone lasting 30 s signals the end of the search.
+R165,Boréal · Diagnostic,"Après 12 secondes, le test du port 2 dure encore 4 secondes.","Après 12 sec, le test du port 2 dure encore 4 s.","After 12
+seconds, the test on port 2 runs for another 4 seconds."
+R166,Delta · Écoute,"Écoutez le signal de référence pendant 2
+sec.","Écoutez le signal de référence pendant 2
+secondes.",Listen to the reference tone for 2 s.
+R167,Nacre · Écran,Gardez la touche 2 enfoncée pendant 5 sec pour régler la luminosité.,Gardez la touche 2 enfoncée pendant 6 secondes pour régler la luminosité.,Hold down key 2 for 6 sec to adjust the brightness.
+R168,Onde · Effets,"L’effet d’écho commence après 15 secondes et dure 60
+s.","L’effet d’écho commence après 15 sec et dure 60
+secondes.","The echo effect starts after 15 seconds and lasts 60
+s."
+R169,Aube · Effets,"L’effet d’écho commence après 2
+secondes et dure 15 secondes.",L’effet d’écho commence après 2 secondes et dure 15 secondes.,"The echo effect starts after 2
+sec and lasts 15
+sec."
+R170,Boréal · Écoute,"Écoutez le signal de référence pendant 20
+secondes.","Écoutez le signal de référence pendant 20
+sec.",Listen to the reference tone for 20 seconds.
+R171,Brise · Connexion,Attendez 2 s avant de reconnecter le casque.,"Attendez 8 S
+avant de reconnecter le casque.",Wait before reconnecting the headset.
+R172,Azimut · Veille,L’écran s’éteint après 12 secondes d’inactivité.,"L’écran s’éteint après 12
+secondes d’inactivité.",The screen turns off after 12s of inactivity.
+R173,Iris · Canal,"Sur le canal 3, laissez le son actif pendant 30
+s.","Sur le canal 3, laissez le son actif pendant 30
+secondes.","On channel 3, leave the sound on for 30 s."
+R174,Clair · Mise en sourdine,"Le microphone reste coupé pendant 45
+secondes.",Le microphone reste coupé pendant 45 sec.,The microphone stays muted for 45 s.
+R175,Élan · Dictaphone,"Après 30 secondes, enregistrez un message de 40 secondes.","Après 30 secondes, enregistrez un message de 42 secondes.","After 30 sec, record a message lasting 42 s."
+R176,Horizon · Dictaphone,"Après 2 sec, enregistrez un message de 4 secondes.","Après 2s, enregistrez un message de 9s.","After 2
+seconds, record a message lasting 9 seconds."
+R177,Largo · Menu,"Le menu revient à l’accueil après 60
+s.",Le menu revient à l’accueil après 60 sec.,The menu returns to the home screen after 60 seconds.
+R178,Largo · Diagnostic,"Après 6
+secondes, le test du port 2 dure encore 25 secondes.","Après 6 s, le test du port 2 dure encore 26
+s.","After 6 s, the test on port 2 runs for another 26 s."
+R179,Brise · Effets,"L’effet d’écho commence après 15
+sec et dure 30 secondes.",L’effet d’écho commence après 15 secondes et dure 35 sec.,"The echo effect starts after 15
+seconds and lasts 35s."
+R180,Tempo · Sonnerie,Le profil 4 répète la sonnerie après 40 secondes.,Le profil 4 répète la sonnerie après 40 sec.,Profile 4 repeats the ringtone after 40 seconds.
+R181,Tempo · Essai stéréo,"Testez le canal gauche pendant 15
+s, puis le canal droit pendant 40 secondes.","Testez le canal gauche pendant 15 secondes, puis le canal droit pendant 40 secondes.","Test the left channel for 15
+sec, then the right channel for 40 seconds."
+R182,Clair · Signal,Un signal de 60 sec annonce la fin de la recherche.,Un signal de 60 secondes annonce la fin de la recherche.,A tone lasting 60 s signals the end of the search.
+R183,Écho · Voyant,Patientez 5 secondes puis observez le voyant.,Observez le voyant.,Watch the indicator.
+R184,Écho · Voyant,"Le voyant clignote pendant 25
+secondes, puis reste allumé.","Le voyant clignote pendant 26 s, puis reste allumé.","The indicator flashes for 26 seconds, then stays on."
+R185,Boréal · Effets,L’effet d’écho commence après 3 secondes et dure 30 secondes.,L’effet d’écho commence après 3 secondes et dure 30 secondes.,"The echo effect starts after 3
+seconds and lasts 30 sec."
+R186,Delta · Veille,L’écran s’éteint après 40 secondes d’inactivité.,L’écran s’éteint après 40 s d’inactivité.,"The screen turns off after 40
+sec of inactivity."
+R187,Aube · Veille,L’écran s’éteint après 60 sec d’inactivité.,L’écran s’éteint après 60 sec d’inactivité.,"The screen turns off after 60
+seconds of inactivity."
+R188,Clair · Dictaphone,"Après 30 s, enregistrez un message de 6 s.","Après 30 sec, enregistrez un message de 11 s.","After 30
+s, record a message lasting 11 seconds."
+R189,Iris · Reconnexion,Attendez 2 sec avant de relancer la connexion.,"Attendez 2
+s avant de relancer la connexion.",Wait 2 sec before reconnecting.
+R190,Clair · Connexion USB,"Après avoir branché le câble, patientez 6 secondes.","Après avoir branché le câble, patientez 7
+s.","After connecting the cable, wait 7
+seconds."
+R191,Iris · Connexion USB,"Après avoir branché le câble, patientez 15 secondes.","Après avoir branché le câble, patientez 20 secondes.","After connecting the cable, wait 20 sec."
+R192,Iris · Essai stéréo,"Testez le canal gauche pendant 3 secondes, puis le canal droit pendant 45 secondes.","Testez le canal gauche pendant 3 s, puis le canal droit pendant 45 sec.","Test the left channel for 3 seconds, then the right channel for 45 seconds."
+R193,Largo · Essai stéréo,"Testez le canal gauche pendant 15 sec, puis le canal droit pendant 12 sec.","Testez le canal gauche pendant 15
+secondes, puis le canal droit pendant 12 s.","Test the left channel for 15 s, then the right channel for 12 sec."
+R194,Cadence · Canal,"Sur le canal 3, laissez le son actif pendant 3
+s.","Sur le canal 3, laissez le son actif pendant 3 sec.","On channel 3, leave the sound on for 3 seconds."
+R195,Nacre · Microphone,Enregistrez votre voix pendant 12 s pour tester le microphone.,"Enregistrez votre voix pendant 12
+sec pour tester le microphone.",Record your voice for 12 seconds to test the microphone.
+R196,Largo · Essai des canaux,"Testez le canal gauche pendant 4 s, puis le canal droit pendant 7 s.","Testez le canal gauche pendant 7 s, puis le canal droit pendant 4 s.","Test the left channel for 4 s, then the right channel for 7 s."
+R197,Brise · Affichage,Le numéro du canal apparaît pendant 2 sec.,"Le numéro du canal apparaît pendant 2
+sec.",The channel number appears for 2 s.
+R198,Tempo · Reconnexion,Attendez 12 secondes avant de relancer la connexion.,Attendez 14 secondes avant de relancer la connexion.,Wait 12 s before reconnecting.
+R199,Azimut · Essai stéréo,"Testez le canal gauche pendant 3
+secondes, puis le canal droit pendant 2
+secondes.","Testez le canal gauche pendant 3 s, puis le canal droit pendant 2 secondes.","Test the left channel for 3
+seconds, then the right channel for 2 s."
+R200,Aube · Diagnostic,"Après 5 secondes, le test du port 2 dure encore 40s.","Après 5 secondes, le test du port 2 dure encore 40 secondes.","After 5
+sec, the test on port 2 runs for another 40
+s."
+R201,Onde · Reconnexion,"Attendez 40
+secondes avant de relancer la connexion.",Attendez 40 sec avant de relancer la connexion.,Wait 40 seconds before reconnecting.
+R202,Largo · Voyant,"Le voyant clignote pendant 60 secondes, puis reste allumé.","Le voyant clignote pendant 65s, puis reste allumé.","The indicator flashes for 65 s, then stays on."
+R203,Nacre · Veille,L’écran s’éteint après 8 secondes d’inactivité.,L’écran s’éteint après 8 secondes d’inactivité.,The screen turns off after 8 s of inactivity.
+R204,Horizon · Signal,Un signal de 40 secondes annonce la fin de la recherche.,"Un signal de 40
+secondes annonce la fin de la recherche.",A tone lasting 40 s signals the end of the search.
+R205,Onde · Essai stéréo,"Testez le canal gauche pendant 10 s, puis le canal droit pendant 25
+secondes.","Testez le canal gauche pendant 10 sec, puis le canal droit pendant 25 s.","Test the left channel for 10
+seconds, then the right channel for 25 s."
+R206,Aube · Appairage,Appuyez sur la touche Bluetooth pendant 25 secondes.,Appuyez sur la touche Bluetooth pendant 25s.,Press the Bluetooth button for 25 s.
+R207,Iris · Microphone,"Enregistrez votre voix pendant 40
+secondes pour tester le microphone.","Enregistrez votre voix pendant 40
+secondes pour tester le microphone.",Record your voice for 40 sec to test the microphone.
+R208,Iris · Démarrage,Maintenez la touche Marche enfoncée pendant 45 secondes.,Maintenez la touche Marche enfoncée pendant 46 secondes.,Hold down the power button for 45 sec.
+R209,Aube · Démarrage,Sélectionnez le profil 3 dans le menu.,"Dans le menu, choisissez le profil 3.",Select profile 3 in the menu.
+R210,Écho · Microphone,Enregistrez votre voix pendant 40 sec pour tester le microphone.,Enregistrez votre voix pendant 40s pour tester le microphone.,Record your voice for 40 sec to test the microphone.
+R211,Iris · Veille,L’écran s’éteint après 45 sec d’inactivité.,L’écran s’éteint après 45 sec d’inactivité.,The screen turns off after 45 s of inactivity.
+R212,Horizon · Écoute,Écoutez le signal de référence pendant 30 sec.,Écoutez le signal de référence pendant 30 sec.,Listen to the reference tone for 32 seconds.
+R213,Nacre · Essai stéréo,"Testez le canal gauche pendant 10 secondes, puis le canal droit pendant 45
+s.","Testez le canal gauche pendant 10
+sec, puis le canal droit pendant 47
+sec.","Test the left channel for 10
+seconds, then the right channel for 47 seconds."
+R214,Brise · Essai stéréo,"Testez le canal gauche pendant 8 secondes, puis le canal droit pendant 10 secondes.","Testez le canal gauche pendant 8
+s, puis le canal droit pendant 10 sec.","Test the left channel for 8 seconds, then the right channel for 10s."
+R215,Brise · Démarrage,"Maintenez la touche Marche enfoncée pendant 8
+s.","Maintenez la touche Marche enfoncée pendant 10
+secondes.",Hold down the power button for 8 sec.
+R216,Iris · Effets,"L’effet d’écho commence après 4
+secondes et dure 20 secondes.",L’effet d’écho commence après 4 sec et dure 20 secondes.,The echo effect starts after 4 seconds and lasts 20 sec.
+R217,Boréal · Appairage,Appuyez sur la touche Bluetooth pendant 45 secondes.,Appuyez sur la touche Bluetooth pendant 45s.,Press the Bluetooth button for 45 seconds.
+R218,Azimut · Diagnostic,Sélectionnez le profil 3 dans le menu.,"Dans le menu, choisissez le profil 3.",Select profile 3 in the menu.
+R219,Nacre · Affichage du témoin,Laissez le témoin allumé au moins 3 secondes.,Laissez le témoin allumé au moins 5 secondes.,Keep the indicator on for at least 5 seconds.
+R220,Cadence · Veille,L’écran s’éteint après 45 secondes d’inactivité.,L’écran s’éteint après 45 secondes d’inactivité.,"The screen turns off after 45
+seconds of inactivity."
+R221,Horizon · Démarrage,Maintenez la touche Marche enfoncée pendant 40 secondes.,Maintenez la touche Marche enfoncée pendant 45 sec.,Hold down the power button for 40 s.
+R222,Delta · Mise en sourdine,Le microphone reste coupé pendant 4 secondes.,Le microphone reste coupé pendant 6 secondes.,"The microphone stays muted for 4
+seconds."
+R223,Horizon · Connexion USB,"Après avoir branché le câble, patientez 30 secondes.","Après avoir branché le câble, patientez 31
+secondes.","After connecting the cable, wait 31
+sec."
+R224,Horizon · Menu,Le menu revient à l’accueil après 60 s.,"Le menu revient à l’accueil après 60
+s.",The menu returns to the home screen after 60s.
+R225,Clair · Canal,"Sur le canal 3, laissez le son actif pendant 15s.","Sur le canal 3, laissez le son actif pendant 15
+sec.","On channel 3, leave the sound on for 15
+seconds."
+R226,Azimut · Affichage,Le numéro du canal apparaît pendant 40 sec.,Le numéro du canal apparaît pendant 40 sec.,"The channel number appears for 42
+seconds."
+R227,Onde · Diagnostic,"Après 10 secondes, le test du port 2 dure encore 40 secondes.","Après 10 secondes, le test du port 2 dure encore 40 sec.","After 10 seconds, the test on port 2 runs for another 40
+s."
+R228,Azimut · Canal,"Sur le canal 3, laissez le son actif pendant 12 sec.","Sur le canal 3, laissez le son actif pendant 12
+s.","On channel 3, leave the sound on for 12
+sec."
+R229,Écho · Reconnexion,Attendez 12 sec avant de relancer la connexion.,"Attendez 12
+sec avant de relancer la connexion.",Wait 12 sec before reconnecting.
+R230,Élan · Sonnerie,"Le profil 4 répète la sonnerie après 6
+secondes.",Le profil 4 répète la sonnerie après 6 s.,Profile 4 repeats the ringtone after 6s.
+R231,Aube · Écoute,Écoutez le signal de référence pendant 20 secondes.,Écoutez le signal de référence pendant 20s.,Listen to the reference tone for 20s.
+R232,Largo · Écran,"Gardez la touche 2 enfoncée pendant 2
+sec pour régler la luminosité.","Gardez la touche 2 enfoncée pendant 3
+secondes pour régler la luminosité.","Hold down key 2 for 3
+seconds to adjust the brightness."
+R233,Élan · Appairage,Appuyez sur la touche Bluetooth pendant 8 s.,Appuyez sur la touche Bluetooth pendant 8 secondes.,"Press the Bluetooth button for 8
+sec."
+R234,Delta · Affichage,"Le numéro du canal apparaît pendant 5
+secondes.",Le numéro du canal apparaît pendant 5 s.,The channel number appears for 5 seconds.
+R235,Aube · Microphone,Enregistrez votre voix pendant 2 s pour tester le microphone.,Enregistrez votre voix pendant 2 secondes pour tester le microphone.,Record your voice for 2 sec to test the microphone.
+R236,Élan · Affichage,Le numéro du canal apparaît pendant 15 secondes.,Le numéro du canal apparaît pendant 15 secondes.,The channel number appears for 15 seconds.
+R237,Delta · Démarrage,Maintenez la touche Marche enfoncée pendant 25 secondes.,Maintenez la touche Marche enfoncée pendant 27 secondes.,"Hold down the power button for 25
+seconds."
+R238,Cadence · Effets,"L’effet d’écho commence après 30 secondes et dure 45
+secondes.",L’effet d’écho commence après 30 secondes et dure 45 secondes.,"The echo effect starts after 30
+sec and lasts 45 sec."
+R239,Élan · Signal,Un signal de 45 secondes annonce la fin de la recherche.,Un signal de 50s annonce la fin de la recherche.,A tone lasting 50 s signals the end of the search.
+R240,Brise · Veille,"L’écran s’éteint après 25
+secondes d’inactivité.",L’écran s’éteint après 25 secondes d’inactivité.,"The screen turns off after 25
+seconds of inactivity."
+R241,Nacre · Reconnexion,Attendez 60 secondes avant de relancer la connexion.,"Attendez 60
+secondes avant de relancer la connexion.","Wait 60
+seconds before reconnecting."
+R242,Aube · Essai stéréo,"Testez le canal gauche pendant 20 secondes, puis le canal droit pendant 5s.","Testez le canal gauche pendant 20 sec, puis le canal droit pendant 5 sec.","Test the left channel for 20 seconds, then the right channel for 5 s."
+R243,Iris · Menu,Le menu revient à l’accueil après 60 sec.,Le menu revient à l’accueil après 60 secondes.,The menu returns to the home screen after 60s.
+R244,Brise · Reconnexion,Attendez 3 secondes avant de relancer la connexion.,Attendez 3 secondes avant de relancer la connexion.,Wait 3 seconds before reconnecting.
+R245,Delta · Essai stéréo,"Testez le canal gauche pendant 4 secondes, puis le canal droit pendant 5 sec.","Testez le canal gauche pendant 4
+secondes, puis le canal droit pendant 5
+s.","Test the left channel for 4
+seconds, then the right channel for 5 seconds."
+R246,Brise · Signal,"Un signal de 5
+sec annonce la fin de la recherche.",Un signal de 5 sec annonce la fin de la recherche.,"A tone lasting 5
+s signals the end of the search."
+R247,Clair · Appairage,Appuyez sur la touche Bluetooth pendant 40 secondes.,Appuyez sur la touche Bluetooth pendant 40 sec.,Press the Bluetooth button for 40 seconds.
+R248,Largo · Écoute,Écoutez le signal de référence pendant 5 secondes.,Écoutez le signal de référence pendant 5 secondes.,Listen to the reference tone for 5 seconds.
+R249,Élan · Écran,Gardez la touche 2 enfoncée pendant 3 secondes pour régler la luminosité.,Gardez la touche 2 enfoncée pendant 8 secondes pour régler la luminosité.,Hold down key 2 for 8 sec to adjust the brightness.
+R250,Iris · Appairage,Appuyez sur la touche Bluetooth pendant 10 secondes.,Appuyez sur la touche Bluetooth pendant 10 secondes.,Press the Bluetooth button for 10 sec.
+R251,Cadence · Mise en sourdine,Le microphone reste coupé pendant 12 s.,Le microphone reste coupé pendant 12 secondes.,"The microphone stays muted for 12
+s."
+R252,Horizon · Veille,L’écran s’éteint après 6 sec d’inactivité.,L’écran s’éteint après 6 secondes d’inactivité.,The screen turns off after 6 seconds of inactivity.
+R253,Azimut · Écoute,Écoutez le signal de référence pendant 60 secondes.,Écoutez le signal de référence pendant 60 secondes.,Listen to the reference tone for 60 seconds.
+R254,Écho · Écoute,Écoutez le signal de référence pendant 60 sec.,"Écoutez le signal de référence pendant 60
+sec.",Listen to the reference tone for 60 seconds.
+R255,Boréal · Démarrage,Maintenez la touche Marche enfoncée pendant 45 sec.,Maintenez la touche Marche enfoncée pendant 50 secondes.,Hold down the power button for 45 s.
+R256,Delta · Reconnexion,Attendez 4 sec avant de relancer la connexion.,Attendez 4 sec avant de relancer la connexion.,"Wait 4
+seconds before reconnecting."
+R257,Tempo · Canal,"Sur le canal 3, laissez le son actif pendant 8
+sec.","Sur le canal 3, laissez le son actif pendant 8 s.","On channel 3, leave the sound on for 8 seconds."
+R258,Brise · Diagnostic,"Après 15 secondes, le test du port 2 dure encore 6 sec.","Après 15
+secondes, le test du port 2 dure encore 6
+secondes.","After 15 seconds, the test on port 2 runs for another 8 seconds."
+R259,Écho · Dictaphone,"Après 4 s, enregistrez un message de 8 sec.","Après 4s, enregistrez un message de 9 secondes.","After 4s, record a message lasting 9 seconds."
+R260,Cadence · Dictaphone,"Après 45 sec, enregistrez un message de 15 sec.","Après 45
+sec, enregistrez un message de 16 secondes.","After 45
+seconds, record a message lasting 15
+s."
+R261,Nacre · Mise en sourdine,Le microphone reste coupé pendant 40 s.,Le microphone reste coupé pendant 40 secondes.,The microphone stays muted for 40 sec.
+R262,Écho · Connexion USB,"Après avoir branché le câble, patientez 3 secondes.","Après avoir branché le câble, patientez 8
+secondes.","After connecting the cable, wait 8 seconds."
+R263,Azimut · Effets,L’effet d’écho commence après 12 secondes et dure 5 secondes.,"L’effet d’écho commence après 12
+secondes et dure 5 sec.",The echo effect starts after 12 sec and lasts 5 seconds.
+R264,Boréal · Dictaphone,"Après 25
+secondes, enregistrez un message de 8 sec.","Après 25
+sec, enregistrez un message de 9
+secondes.","After 25 seconds, record a message lasting 9 s."
+R265,Horizon · Mise en sourdine,Le microphone reste coupé pendant 15 secondes.,Le microphone reste coupé pendant 15 secondes.,The microphone stays muted for 15 seconds.
+R266,Horizon · Confirmation,Le message de confirmation reste affiché pendant 20 sec.,Le message de confirmation reste affiché pendant 20 sec.,The confirmation message remains on screen for 20 s.
+R267,Écho · Confirmation,Le message de confirmation reste affiché pendant 4 secondes.,Le message de confirmation reste affiché pendant 4s.,The confirmation message remains on screen for 4 seconds.
+R268,Brise · Menu,Le menu revient à l’accueil après 2s.,"Le menu revient à l’accueil après 2
+secondes.",The menu returns to the home screen after 2 seconds.
+R269,Horizon · Écran,Gardez la touche 2 enfoncée pendant 25 secondes pour régler la luminosité.,Gardez la touche 2 enfoncée pendant 30 secondes pour régler la luminosité.,Hold down key 2 for 30 seconds to adjust the brightness.
+R270,Largo · Microphone,"Enregistrez votre voix pendant 45
+s pour tester le microphone.",Enregistrez votre voix pendant 45 sec pour tester le microphone.,Record your voice for 47 s to test the microphone.
+R271,Delta · Voyant,"Le voyant clignote pendant 5 secondes, puis reste allumé.","Le voyant clignote pendant 6 secondes, puis reste allumé.","The indicator flashes for 6 s, then stays on."
+R272,Élan · Confirmation,Le message de confirmation reste affiché pendant 25 secondes.,Le message de confirmation reste affiché pendant 25 secondes.,"The confirmation message remains on screen for 25
+s."
+R273,Tempo · Connexion USB,"Après avoir branché le câble, patientez 3 sec.","Après avoir branché le câble, patientez 4 sec.","After connecting the cable, wait 4
+sec."
+R274,Aube · Reconnexion,Attendez 4 s avant de relancer la connexion.,"Attendez 4
+secondes avant de relancer la connexion.",Wait 4 seconds before reconnecting.
+R275,Écho · Affichage,Le numéro du canal apparaît pendant 4 secondes.,Le numéro du canal apparaît pendant 4 sec.,"The channel number appears for 4
+seconds."
+R276,Cadence · Voyant,"Le voyant clignote pendant 2 sec, puis reste allumé.","Le voyant clignote pendant 7
+secondes, puis reste allumé.","The indicator flashes for 7 seconds, then stays on."
+R277,Aube · Sonnerie,"Le profil 4 répète la sonnerie après 45
+s.","Le profil 4 répète la sonnerie après 45
+secondes.","Profile 4 repeats the ringtone after 45
+s."
+R278,Largo · Dictaphone,"Après 2 s, enregistrez un message de 6 sec.","Après 2 secondes, enregistrez un message de 8 secondes.","After 2 s, record a message lasting 8 seconds."
+R279,Iris · Confirmation,"Le message de confirmation reste affiché pendant 3
+sec.",Le message de confirmation reste affiché pendant 3 s.,"The confirmation message remains on screen for 3
+sec."
+R280,Iris · Affichage,"Le numéro du canal apparaît pendant 4
+s.",Le numéro du canal apparaît pendant 4 secondes.,The channel number appears for 4 sec.
+R281,Onde · Menu,Le menu revient à l’accueil après 4 secondes.,"Le menu revient à l’accueil après 4
+sec.",The menu returns to the home screen after 4 seconds.
+R282,Onde · Confirmation,Le message de confirmation reste affiché pendant 2 secondes.,"Le message de confirmation reste affiché pendant 2
+s.",The confirmation message remains on screen for 2 seconds.
+R283,Delta · Connexion USB,Sélectionnez le profil 3 dans le menu.,"Dans le menu, choisissez le profil 3.",Select profile 3 in the menu.
+R284,Élan · Voyant,"Le voyant clignote pendant 40 secondes, puis reste allumé.","Le voyant clignote pendant 45 sec, puis reste allumé.","The indicator flashes for 45s, then stays on."
+R285,Brise · Connexion USB,"Après avoir branché le câble, patientez 60 s.","Après avoir branché le câble, patientez 62 sec.","After connecting the cable, wait 62 seconds."
+R286,Nacre · Diagnostic,"Après 60 secondes, le test du port 2 dure encore 45 secondes.","Après 60
+sec, le test du port 2 dure encore 45 s.","After 60 seconds, the test on port 2 runs for another 45 seconds."
+R287,Boréal · Reconnexion,Attendez 2 secondes avant de relancer la connexion.,Attendez 2 secondes avant de relancer la connexion.,"Wait 2
+s before reconnecting."
+R288,Tempo · Dictaphone,"Après 3
+secondes, enregistrez un message de 8 secondes.","Après 3 secondes, enregistrez un message de 10 secondes.","After 3 sec, record a message lasting 10 seconds."
+R289,Aube · Mise en sourdine,Le microphone reste coupé pendant 10 secondes.,Le microphone reste coupé pendant 10 sec.,The microphone stays muted for 10 sec.
+R290,Tempo · Microphone,Enregistrez votre voix pendant 8 sec pour tester le microphone.,Enregistrez votre voix pendant 8 secondes pour tester le microphone.,Record your voice for 8 sec to test the microphone.
+R291,Brise · Dictaphone,Sélectionnez le profil 3 dans le menu.,"Dans le menu, choisissez le profil 3.",Select profile 3 in the menu.
+R292,Clair · Essai stéréo,"Testez le canal gauche pendant 12 secondes, puis le canal droit pendant 15 secondes.","Testez le canal gauche pendant 12 secondes, puis le canal droit pendant 15 secondes.","Test the left channel for 12 seconds, then the right channel for 15 s."
+R293,Largo · Affichage,Le numéro du canal apparaît pendant 20 secondes.,"Le numéro du canal apparaît pendant 20
+sec.",The channel number appears for 20 seconds.
+R294,Horizon · Diagnostic,"Après 15 secondes, le test du port 2 dure encore 2 secondes.","Après 15 secondes, le test du port 2 dure encore 2 secondes.","After 15
+sec, the test on port 2 runs for another 2 seconds."
+R295,Nacre · Écoute,Écoutez le signal de référence pendant 4 secondes.,"Écoutez le signal de référence pendant 4
+secondes.",Listen to the reference tone for 4 seconds.
+R296,Iris · Diagnostic,"Après 10
+sec, le test du port 2 dure encore 3 secondes.","Après 10 s, le test du port 2 dure encore 3 secondes.","After 10s, the test on port 2 runs for another 3 s."
+R297,Clair · Affichage,Le numéro du canal apparaît pendant 15 s.,Le numéro du canal apparaît pendant 20 secondes.,The channel number appears for 20 s.
+R298,Élan · Démarrage,Maintenez la touche Marche enfoncée pendant 15 secondes.,Maintenez la touche Marche enfoncée pendant 17 s.,Hold down the power button for 15 seconds.
+R299,Nacre · Canal,"Sur le canal 3, laissez le son actif pendant 45 secondes.","Sur le canal 3, laissez le son actif pendant 45
+s.","On channel 3, leave the sound on for 45
+seconds."
+R300,Horizon · Canal,"Sur le canal 3, laissez le son actif pendant 15s.","Sur le canal 3, laissez le son actif pendant 15s.","On channel 3, leave the sound on for 15 seconds."

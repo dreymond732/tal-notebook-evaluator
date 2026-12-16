@@ -22,6 +22,29 @@ FINAL_S2 = 'Notebooks contrôles finaux/S2/Controle_final_S2_algorithmique_fichi
 
 
 class AllControlsDistributionTests(unittest.TestCase):
+    def test_manuel_s3_charge_et_redistribue(self):
+        from contextlib import chdir
+        prep.render(self.output, self.url)
+        sujet = self.output / DUREES_S3
+        csv = sujet.with_name('manuel_audio.csv')
+        self.assertEqual(csv.read_bytes(), (ROOT / prep.MANUAL).read_bytes())
+        cells = json.loads(sujet.read_text(encoding='utf-8'))['cells']
+        lecture = next(c for c in cells if c['id'] == 'manuel')
+        # Uniquement le chargeur fourni dans le sujet versionné.
+        with chdir(sujet.parent):
+            contexte = {}
+            exec(''.join(lecture['source']), contexte)
+            self.assertEqual(list(contexte['manuel']), [f'R{i:03d}' for i in range(1, 301)])
+            csv.unlink()
+            with self.assertRaisesRegex(FileNotFoundError, 'manuel_audio.csv'):
+                exec(''.join(lecture['source']), contexte)
+        with self.assertRaisesRegex(ValueError, 'manuel_audio.csv'):
+            prep.verify_rendered(self.output, self.url)
+        prep.render(self.output, self.url)
+        csv.write_bytes(b'incomplet')
+        with self.assertRaisesRegex(ValueError, 'manuel_audio.csv'):
+            prep.verify_rendered(self.output, self.url)
+
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
