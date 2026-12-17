@@ -15,3 +15,13 @@ Les cinq exercices sont obligatoires. Les acquis mobilisés sont la normalisatio
 | 5. Repérer un seuil inversé | Adapter la sélection des rubriques, lancer le repérage spaCy et relever une inversion. | Filtre pour chacun des trois statuts, effectif examiné, identifiant, expressions et étiquettes FR2 et EN2. | 6 | Conservé |
 
 Le sujet se trouve dans `Notebooks contrôles finaux/S3/`. L’étudiant dépose son notebook exécuté, dont la cellule d’enregistrement conserve la sortie JSON. Il peut aussi garder le fichier JSON de secours. La distribution injecte l’adresse de dépôt et le tuteur applique le profil commun des contrôles. Le correcteur autonome dans `Corrigés modèles/Contrôles finaux/controle-durees-s3/` reste réservé à l’enseignant et permet la correction par lot.
+
+## Adaptation du 16 décembre 2026
+
+| Source intégrée (#88) | Cible validée par l’enseignant | Vérification |
+|---|---|---|
+| Mission de relecture | Deux questions sur les valeurs et le sens des consignes | Même périmètre des exercices 1 à 4 puis 5 |
+| Manuel incorporé | Dépôt de `manuel_audio.csv` dans Colab, lecture fournie et non notée | 300 rubriques dans le même ordre, textes et sauts de ligne conservés |
+| Exercices 1 à 5 et restitution | Matrice ci-dessus inchangée | Même barème, même contrat JSON et mêmes correcteurs |
+
+Distribuer le CSV avec le notebook du même dossier. Seul le notebook exécuté est à remettre.

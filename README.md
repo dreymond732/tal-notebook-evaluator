@@ -65,7 +65,7 @@ anciens chemins gérés, dont `dist/Notebooks contrôles finaux/DevoirS1.ipynb`.
 
 ### Tester le contrôle S3 sur les durées
 
-Avec la branche à tester installée sur le serveur, utilisez la procédure habituelle `bash deploy.sh` pour générer la distribution avec votre `TAL_PUBLIC_URL` et relancer l’application. Ouvrez **`dist/Notebooks contrôles finaux/S3/S3_Controle_durees_Etudiant.ipynb`**. Renseignez une identité de test, exécutez le cahier jusqu’à **Enregistrer les réponses**, puis téléchargez le notebook avec ses sorties. Le lien de la dernière cellule ouvre le formulaire de dépôt. Le serveur reconnaît l’épreuve dans le fichier, même renommé.
+Avec la branche à tester installée sur le serveur, utilisez la procédure habituelle `bash deploy.sh` pour générer la distribution avec votre `TAL_PUBLIC_URL` et relancer l’application. Ouvrez **`dist/Notebooks contrôles finaux/S3/S3_Controle_durees_Etudiant.ipynb`**. Déposez le fichier **`manuel_audio.csv`** du même dossier dans le volet Fichiers de Colab. Renseignez une identité de test, exécutez le cahier jusqu’à **Enregistrer les réponses**, puis téléchargez le notebook avec ses sorties. Le lien de la dernière cellule ouvre le formulaire de dépôt. Le serveur reconnaît l’épreuve dans le fichier, même renommé.
 
 Le déposant reçoit une confirmation. La note sur 20, le rapport par critère et la copie se trouvent dans `soumissions/controle_durees_S3/` (journal CSV, `rapport/` et `nb/`). Le JSON de secours peut être lu avec le notebook de correction enseignant rangé dans `Corrigés modèles/Contrôles finaux/controle-durees-s3/`.
 

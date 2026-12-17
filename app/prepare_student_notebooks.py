@@ -135,9 +135,14 @@ def distribution_sources(root=ROOT):
             yield entry, root / entry["notebook"]
 
 
+MANUAL = "Notebooks contrôles finaux/S3/manuel_audio.csv"
+
+
 def check_sources(root=ROOT, expected_url=None):
     count = 0
     for entry, source in distribution_sources(root):
+        if entry["id"] == "controle-durees-s3" and not (root / MANUAL).is_file():
+            raise ValueError(f"Fichier manquant : {MANUAL}")
         nb = json.loads(source.read_text(encoding="utf-8"))
         if entry["active"]:
             resolved = resolve_notebook(nb)
@@ -162,6 +167,10 @@ def verify_rendered(output, base_url, root=ROOT):
     base_url = public_url(base_url)
     count = 0
     for entry, source in distribution_sources(root):
+        if entry["id"] == "controle-durees-s3":
+            manual = output / MANUAL
+            if not manual.is_file() or manual.read_bytes() != (root / MANUAL).read_bytes():
+                raise ValueError(f"Manuel absent ou modifié : {MANUAL}")
         original = json.loads(source.read_text(encoding="utf-8"))
         rendered = json.loads((output / entry["notebook"]).read_text(encoding="utf-8"))
         expected = distributable(original, base_url, can_submit=entry["active"])
@@ -203,6 +212,8 @@ def render(output, base_url, root=ROOT):
         if any(p.is_symlink() for p in contents):
             raise ValueError("La distribution existante contient un lien symbolique.")
         allowed = set(previous["notebooks"]) | {MANIFEST}
+        if previous.get("resources") == [MANUAL]:
+            allowed.add(MANUAL)
         if any(p.relative_to(output).as_posix() not in allowed for p in contents if p.is_file()):
             raise ValueError("La distribution contient des fichiers étrangers : remplacement refusé.")
     check_sources(root, base_url)
@@ -210,15 +221,20 @@ def render(output, base_url, root=ROOT):
     temporary = Path(tempfile.mkdtemp(prefix=".tal-dist-", dir=output.parent))
     backup = None
     try:
+        resources = []
         for entry, source in distribution_sources(root):
             nb = json.loads(source.read_text(encoding="utf-8"))
             nb = distributable(nb, base_url, can_submit=entry["active"])
             target = temporary / entry["notebook"]
             target.parent.mkdir(parents=True, exist_ok=True)
+            if entry["id"] == "controle-durees-s3":
+                shutil.copyfile(root / MANUAL, temporary / MANUAL)
+                resources.append(MANUAL)
             target.write_text(json.dumps(nb, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         count = verify_rendered(temporary, base_url, root)
         (temporary / MANIFEST).write_text(json.dumps({
             "format": "tal-distribution-v1",
+            "resources": resources,
             "notebooks": [entry["notebook"] for entry, _ in distribution_sources(root)],
         }, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         if output.exists():
